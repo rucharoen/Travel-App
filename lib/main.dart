@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'home_page.dart';
 import 'detail_page.dart';
-import 'models/place.dart';
+
 
 void main() {
   runApp(const MyApp());
